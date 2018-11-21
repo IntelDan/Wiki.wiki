@@ -5,6 +5,7 @@ Use gtags.vim to nagivate code, and bind the below keys:
     Alt + d: find definition
 
 first need to define the keybings in gtags-scope.vim:
+
     "find definition
     :nmap <M-d> :Gtags -d <CR>
     "find symbol
@@ -13,6 +14,7 @@ first need to define the keybings in gtags-scope.vim:
     :nmap <M-r> :Gtags -r <CR>
 
 Then add below code to the .vimrc under the gtags：
+
      execute "set <M-d>=\ed"
      execute "set <M-s>=\es"
      execute "set <M-r>=\er"
