@@ -16,3 +16,8 @@
 
 ## Information
 * [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+## ROS compile problem
+* Q:must not contain the following tags: run_depend
+  A:The issue is that the actionlib tutorial has not been updated since catkin_create_pkg has been updated (and now generates package.xml format 2).
+ try to replace the 2 run_depend with exec_depend 
+
