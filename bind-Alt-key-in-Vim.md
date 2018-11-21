@@ -12,7 +12,7 @@ first need to define the keybings in gtags-scope.vim:
     "find reference
     :nmap <M-r> :Gtags -r <CR>
 
-Then add below code to the .vimrc under the gtags.
+Then add below code to the .vimrc under the gtags：
             execute "set <M-d>=\ed"
             execute "set <M-s>=\es"
             execute "set <M-r>=\er"
