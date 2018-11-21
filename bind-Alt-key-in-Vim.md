@@ -19,5 +19,5 @@ Then add below code to the .vimrc under the gtags：
      execute "set <M-s>=\es"
      execute "set <M-r>=\er"
 
-How to define the above three lines according to this[https://stackoverflow.com/questions/7501092/can-i-map-alt-key-in-vim].
+How to define the above three lines according to {this}[https://stackoverflow.com/questions/7501092/can-i-map-alt-key-in-vim].
 
