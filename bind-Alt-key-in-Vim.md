@@ -18,6 +18,6 @@ Then add below code to the .vimrc under the gtags：
      execute "set <M-d>=\ed"
      execute "set <M-s>=\es"
      execute "set <M-r>=\er"
-
+If need to bind new key with Alt, just change the word after "\e".
 How to define the above three lines according to [this](https://stackoverflow.com/questions/7501092/can-i-map-alt-key-in-vim).
 
