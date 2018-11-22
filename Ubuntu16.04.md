@@ -8,5 +8,5 @@
 当前chrome版本不能直接拖拽.crx到extension里面安装了，简单的方法：
 
 1. 打开开发者模式。
-2. unizp siwtchyomega.crx
+2. unizp SwitchyOmega.crx
 3. 通过load unpacked 将switchyomega.crx解压后的文件夹加载进来就OK了。
